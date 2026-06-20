@@ -1,0 +1,17 @@
+{
+  "name": "shaft",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+ "scripts": {
+  "backend": "npm run dev --prefix backend",
+  "frontend": "npm run dev --prefix frontend",
+  "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+},
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
